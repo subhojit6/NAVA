@@ -171,6 +171,9 @@
      ============================== */
   const heroVideo = document.getElementById('heroVideo');
   if (heroVideo) {
+    // slow down playback for cinematic feel
+    heroVideo.playbackRate = 0.7;
+
     window.addEventListener('scroll', () => {
       const scrolled = window.scrollY;
       if (scrolled < window.innerHeight) {
